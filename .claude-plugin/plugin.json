@@ -1,6 +1,6 @@
 {
   "name": "build-right-lite",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Offline IaC security and architecture scanner for Google Cloud Terraform. Audits least privilege, network exposure, and secrets.",
   "author": {
     "name": "Oculix LLC",
