@@ -1,0 +1,13 @@
+{
+  "name": "build-right-lite",
+  "version": "1.0.0",
+  "description": "Offline IaC security and architecture scanner for Google Cloud Terraform. Audits least privilege, network exposure, and secrets.",
+  "author": {
+    "name": "Oculix LLC",
+    "url": "https://oculix.io"
+  },
+  "homepage": "https://oculix.io/skills/build-right/",
+  "repository": "https://github.com/oculixllc/build-right-lite",
+  "license": "Oculix Free",
+  "keywords": ["gcp", "terraform", "iac-security", "least-privilege", "cloud-architecture"]
+}
