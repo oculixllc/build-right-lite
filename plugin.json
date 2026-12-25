@@ -16,6 +16,5 @@
     "Run /build-right-lite review ./terraform to scan for IAM and security risks",
     "Design a secure Google Cloud system using /build-right-lite design",
     "Audit Terraform files offline against SAIF least-privilege standards"
-  ],
-  "logo": "assets/icon.png"
+  ]
 }
