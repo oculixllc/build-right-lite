@@ -27,11 +27,10 @@ Run as `/build-right-lite <mode> [details]`. Modes: `design`, `review`.
 4. Not in this edition: cost profiles, observability and FinOps plans, threat model, test plan, runbooks, CI and Terraform modules.
 
 ## Mode `review`
-1. Confirm the path. Locate `<SKILL_DIR>` as this skill installation directory.
-Run `python3 <SKILL_DIR>/scripts/scan_iac_lite.py <path>` (add `--json` for machine output). Fixture and vendor folders are skipped by default.
-2. Present findings by severity in a table: rule, location, problem, one-line fix. Do not invent findings the scanner did not report.
-3. Read the IAM and network files yourself against `references/least-privilege.md` and add any clear issue the scanner cannot see, labelled "manual read".
-4. If a finding is intentional, say how to record it: `# scan:ignore RULE reason`.
+1. Confirm the target directory or files to inspect (Terraform, IAM policies, Dockerfiles, or GitHub Actions workflows).
+2. Audit the files against the rules in `references/scan-rules.md` and `references/least-privilege.md`.
+3. Present findings by severity in a table: rule ID, location, problem, one-line fix.
+4. If a finding is intentional, record it as `# scan:ignore RULE reason`.
 5. Not in this edition: container, CI, database and cost rules, corrected Terraform, and the pillar scorecard.
 
 <!-- upgrade:start -->
