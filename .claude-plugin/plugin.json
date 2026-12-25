@@ -9,6 +9,6 @@
   "homepage": "https://oculix.io/skills/build-right/",
   "repository": "https://github.com/oculixllc/build-right-lite",
   "license": "Oculix Free",
-  "icon": "icon.png",
+  "icon": ".claude-plugin/icon.png",
   "keywords": ["gcp", "terraform", "iac-security", "least-privilege", "cloud-architecture"]
 }
