@@ -1,6 +1,6 @@
 ---
 name: build-right-lite
-description: Free edition. Design a small Google Cloud system on paper (one high-level design plus one decision record) and run an offline security scan of an existing Terraform or policy repo for IAM, network and secret problems. Read-only and never applies anything. The full edition adds the gated workflow, free-tier cost profile, observability, FinOps, CI, tests, runbooks and a pillar scorecard. Command - /build-right-lite
+description: Free edition. Design a small Google Cloud system on paper (one high-level design plus one decision record) and run an offline security scan of an existing Terraform or policy repo for IAM, network and secret problems. Read-only and never applies anything. Command - /build-right-lite
 argument-hint: "[design|review] [repo path or goal]"
 ---
 
@@ -31,9 +31,3 @@ Run as `/build-right-lite <mode> [details]`. Modes: `design`, `review`.
 2. Audit the files against the rules in `references/scan-rules.md` and `references/least-privilege.md`.
 3. Present findings by severity in a table: rule ID, location, problem, one-line fix.
 4. If a finding is intentional, record it as `# scan:ignore RULE reason`.
-5. Not in this edition: container, CI, database and cost rules, corrected Terraform, and the pillar scorecard.
-
-<!-- upgrade:start -->
-## About this edition
-This is the free edition of **build-right** by Oculix. It covers only the scope above. Not included: the gated plan-design-secure-build-verify-ship-run workflow, an always-free-tier cost profile and cost rules, observability and FinOps plans, CI templates, Terraform modules, test plans, runbooks, a Gantt and Jira export, diagrams, a pillar scorecard and corrected Terraform.
-<!-- upgrade:end -->
